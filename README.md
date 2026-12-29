@@ -10,10 +10,10 @@ Software engineering student at Astana IT University · Kazakhstan · RU / KZ / 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Moneybek](https://github.com/Bulatovv8/moneybek)** | Personal finance app for iOS & Android, built for App Store release. Drag-and-drop money flows, budgets, multi-currency accounts, family budgets, AI receipt & statement parsing. | Expo · React Native · TypeScript · Supabase · Postgres · Claude API |
+| **Moneybek** <sub>(App Store · private code)</sub> | Personal finance app for iOS & Android, live on the App Store. Drag-and-drop money flows, budgets, multi-currency accounts, family budgets, AI receipt & statement parsing. | Expo · React Native · TypeScript · Supabase · Postgres · Claude API |
 | **DAKLAB CRM** <sub>(commercial, private)</sub> | Multi-tenant SaaS inbox for WhatsApp, Telegram and Instagram with an AI agent and knowledge base. Running in production. | Next.js · NestJS · Prisma · PostgreSQL · Redis · BullMQ · Docker |
 | **[SENIM AI](https://github.com/Bulatovv8/senim-ai)** | FraudTech MVP: checks supplier invoices *before* payment — IBAN substitution, duplicates, VAT errors, anomalous amounts. Fully on-prem, no external AI. | FastAPI · scikit-learn · Tesseract OCR · Next.js · PostgreSQL |
-| **[UpCoach AI](https://github.com/Bulatovv8/upcoach-ai)** | Football coaching platform: drill cards, drag-and-drop tactical board, formations. RU / KZ / EN. | React · Vite · Tailwind |
+| **UpCoach AI** <sub>(App Store · private code)</sub> | Football coaching app, live on the App Store: drill cards, drag-and-drop tactical board, formations. RU / KZ / EN. | React · Vite · Tailwind |
 | **[ClickUp → Telegram bot](https://github.com/Bulatovv8/clickup-telegram-bot)** | Pushes important ClickUp task events to Telegram chats, with filters, subscriptions and webhook verification. | Node.js · Express · PostgreSQL · Docker |
 | **[CargoTwin AI](https://github.com/Bulatovv8/cargotwin-ai)** | IoT digital twin for cargo monitoring with anomaly detection (university project). | Node-RED · Node.js · Wokwi |
 

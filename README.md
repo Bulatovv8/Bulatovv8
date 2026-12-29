@@ -1,0 +1,33 @@
+<h1>Artur Bulatov</h1>
+
+**Full-stack & mobile developer.** I build products end to end — from database schema and APIs to mobile UI, deployment and monitoring — and ship them to real users.
+
+Software engineering student at Astana IT University · Kazakhstan · RU / KZ / EN
+
+---
+
+### Featured work
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[Moneybek](https://github.com/Bulatovv8/moneybek)** | Personal finance app for iOS & Android, built for App Store release. Drag-and-drop money flows, budgets, multi-currency accounts, family budgets, AI receipt & statement parsing. | Expo · React Native · TypeScript · Supabase · Postgres · Claude API |
+| **[DAKLAB CRM](https://github.com/Bulatovv8/daklab-crm)** | Multi-tenant SaaS inbox for WhatsApp, Telegram and Instagram with an AI agent and knowledge base. Running in production. | Next.js · NestJS · Prisma · PostgreSQL · Redis · BullMQ · Docker |
+| **[SENIM AI](https://github.com/Bulatovv8/senim-ai)** | FraudTech MVP: checks supplier invoices *before* payment — IBAN substitution, duplicates, VAT errors, anomalous amounts. Fully on-prem, no external AI. | FastAPI · scikit-learn · Tesseract OCR · Next.js · PostgreSQL |
+| **[UpCoach AI](https://github.com/Bulatovv8/upcoach-ai)** | Football coaching platform: drill cards, drag-and-drop tactical board, formations. RU / KZ / EN. | React · Vite · Tailwind |
+| **[ClickUp → Telegram bot](https://github.com/Bulatovv8/clickup-telegram-bot)** | Pushes important ClickUp task events to Telegram chats, with filters, subscriptions and webhook verification. | Node.js · Express · PostgreSQL · Docker |
+| **[CargoTwin AI](https://github.com/Bulatovv8/cargotwin-ai)** | IoT digital twin for cargo monitoring with anomaly detection (university project). | Node-RED · Node.js · Wokwi |
+
+### What I work with
+
+**Languages** — TypeScript, JavaScript, Python, SQL, Java
+**Frontend & mobile** — React, Next.js, React Native / Expo, Tailwind, TanStack Query
+**Backend** — NestJS, FastAPI, Node.js, Prisma, SQLAlchemy, REST, WebSockets, queues (BullMQ / Redis)
+**Data** — PostgreSQL, Supabase (RLS, Edge Functions, pg_cron), Redis, pgvector
+**AI** — LLM integrations (Claude API), RAG / knowledge bases, OCR, anomaly detection (Isolation Forest)
+**Infra** — Docker Compose, Linux servers, Caddy / TLS, backups & restore checks, GitHub Actions CI, EAS builds
+
+### How I work
+
+- Ship to production, not just to a demo: migrations, backups, monitoring, rollback plans.
+- Security by default: tenant isolation, encrypted secrets, CSRF, role-based access.
+- Tests and type checks on every change.
